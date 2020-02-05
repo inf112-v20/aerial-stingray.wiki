@@ -1,0 +1,2 @@
+På dette møtet koblet vi PCen til Lars opp på en storskjerm og hadde en felles kode "session". Sammen begynte vi å implementere kode til Board, Placeable og Player. Slik får alle mulighet til å komme med innspill, samtidig som det gir alle en viss forståelse for hoved-mekanismen og dens funksjon. På slutten så vi over hva som var skrevet hittil, og skrev ned punkter på hva som skal gjøres til neste gang. 
+
