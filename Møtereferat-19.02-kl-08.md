@@ -1,0 +1,1 @@
+Fikk tilbakemelding på forrige obligatoriske innleveringer. Skrev ned punktvis hva vi må fikse til neste gang og følge litt ekstra med på. Begynte på obligatorisk innlevering 2, og så på deloppgave 1 og 2. Skrev punktvis hvordan gruppedynamikk og kommunikasjon i gruppa er, og hvordan rollene fungerer. Begynte deretter på brukerhistorier og akspetansekriterier. 
