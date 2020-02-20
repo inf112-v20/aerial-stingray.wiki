@@ -1,0 +1,1 @@
+Endret designet på boardet i Tiles - altså hvor eventsene skulle ligge på boardet. Lagde også 3 objectlayers - en for events, og en egen for walls og en egen for lasers. Fortsatte også på deloppgave 2, og da mest på akseptansekriteriene og arbeidsoppgavene. 
