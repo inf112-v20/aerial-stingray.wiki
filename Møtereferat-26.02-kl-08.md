@@ -1,0 +1,1 @@
+I dag har vi sett videre på gjennomføringen av oppgavene før levering på fredag. Vi fordelte oppgaver individuelt, og jobbet deretter. Vi fullførte store deler av den skriftlige delen til obligatorisk oppgave 2, og begynner å nærme oss noe på kodedelen av oppgaven. På slutten samlet vi oss for å skrive ned noe tanker til retrospektiv av denne sprinten.  
