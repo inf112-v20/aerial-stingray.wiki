@@ -1,0 +1,1 @@
+Fortsatte videre på programkort. Lagd 1 package cards, med 3 klasser CardTypes, Deck og ProgramCard. Når disse var implementert, gikk vi videre til Player og Game; for at de skal bruke programkort istedenfor tastetrykk for å bevege spillerne. Videre satt vi alle hver for oss å leste litt om hvordan vi skal kunne grafisk implementere programkortene. 
