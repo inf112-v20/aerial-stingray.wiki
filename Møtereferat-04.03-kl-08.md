@@ -1,0 +1,1 @@
+Videre planlegging av hvordan vi skal jobbe fremover med prosjektet. Oppdaterte projectboard, og begynte på noen TODO's. Oppdaterte metoden vår move(), for å fikse bug's fra forrige sprint. Oppdaterte også metoden handleEvent, for å fikse en bug som oppstod i conveyor. Deretter startet vi på programkort, som vi vil fortsette videre på neste møte. 
