@@ -1,0 +1,1 @@
+Fikk først tilbakemelding på forrige obligatoriske innlevering, hvor vi skrev ned viktige punkter for å kunne gjøre det bedre til neste gang. Deretter satt vi oss litt individuelt hvor en jobbet med brukerhistorier, design, bugs og generell implementasjon. Diskuterte litt hvordan vi skulle jobbe videre, og kom frem til at det fungerer godt sånn som det gjør nå. 
