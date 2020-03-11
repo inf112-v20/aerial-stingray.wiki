@@ -1,0 +1,1 @@
+Møttes for å diskutere litt videre arbeidsoppgaver. Begynte deretter å jobbe med programkortene, hvor vi delte oss opp. Noen jobbet med implementeringen, mens andre jobbet med designet på kortene. Når designet var ferdig, fikk vi implementert ett av kortene og fikk smått begynt på den underliggende funksjonen til kortene.  
