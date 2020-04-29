@@ -1,3 +1,3 @@
-Diskuterte hvordan vi skal gjennomføre siste delen av prosjektet. Vi kom frem til at vi skulle gi oss på Networking, og heller bare fokusere på singleplayer for vi så det ikke var mulig å komme i mål. Deretter diskuterte vi videre problemer og hvordan vi skulle fikse på det. Jobbet deretter videre på spillet og presentasjonen. Alle deltakere var tilstede under dette møtet. 
+Diskuterte hvordan vi skal gjennomføre siste delen av prosjektet. Vi kom frem til at vi skulle gi oss på Networking, og heller bare fokusere på singleplayer for vi så det ikke var mulig å komme i mål. Deretter diskuterte vi videre problemer og hvordan vi skulle fikse på det. Jobbet deretter videre på spillet og presentasjonen. Alle på gruppen var tilstede under dette møtet. 
 
 Meeting minutes: 2 timer
